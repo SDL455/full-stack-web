@@ -1,10 +1,16 @@
-
-import './globals.css'
-export const metadata = { title: 'Admin - ECommerce', description: 'Admin Dashboard' }
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+import "./globals.css";
+export const metadata = {
+  title: "Admin - ECommerce",
+  description: "Admin Dashboard",
+};
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
     <html lang="lo">
       <body>{children}</body>
     </html>
-  )
+  );
 }
